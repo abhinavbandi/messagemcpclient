@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Error Analyzer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<table class="error-table">
+    <thead>
+    <tr>
+        <th>Message</th>
+        <th>Summary</th>
+    </tr>
+    </thead>
+    <tbody id="error-table-body"></tbody>
+</table>
+
+<!-- Modal -->
+<div id="modal" class="modal hidden">
+    <div class="modal-content">
+        <h2>Message Summary</h2>
+        <div id="modal-body"></div>
+        <button onclick="closeModal()">Close</button>
+    </div>
+</div>
+
+<script src="index.js" defer></script>
+</body>
+</html>
